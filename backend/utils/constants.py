@@ -1,0 +1,18 @@
+from enum import Enum
+
+
+class ComplaintStatus(str, Enum):
+
+    SUBMITTED = "SUBMITTED"
+
+    AI_ANALYZING = "AI_ANALYZING"
+
+    DEPARTMENT_ASSIGNED = "DEPARTMENT_ASSIGNED"
+
+    ENGINEER_ASSIGNED = "ENGINEER_ASSIGNED"
+
+    IN_PROGRESS = "IN_PROGRESS"
+
+    RESOLVED = "RESOLVED"
+
+    REJECTED = "REJECTED"

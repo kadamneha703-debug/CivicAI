@@ -1,0 +1,134 @@
+{
+  "home": "Home",
+  "features": "Features",
+  "workflow": "Workflow",
+  "why": "Why CivicAI",
+  "track": "Track",
+  "login": "Officer Login",
+  "report": "Report Complaint",
+
+  "heroTag": "AI Powered Governance",
+
+  "heroTitle1": "Building",
+
+  "heroTitle2": "Smarter Cities",
+
+  "heroTitle3": "with AI Agents",
+
+  "heroDescription": "Upload a photo, record your voice, share your location and let AI automatically detect, prioritize, assign department and track every complaint.",
+
+  "reportIssue": "Report Issue",
+
+  "learnMore": "Learn More",
+
+  "vision": "Vision Agent",
+
+  "speech": "Speech Agent",
+
+  "policy": "Policy Agent",
+
+  "priority": "Priority Agent",
+
+  "duplicate": "Duplicate Agent",
+  "heroTop": "Government of India • AI Powered Civic Complaint System",
+  "heroTitle1": "Report Civic Problems",
+  "heroTitle2": "Faster with Artificial Intelligence",
+  "heroDescription": "Upload an image, record your voice, share your location and let AI automatically detect the issue, assign the correct department, prioritize it and provide real-time tracking until resolution.",
+
+  "departments": "Departments",
+  "monitoring": "Monitoring",
+  "automation": "Automation",
+  "digital": "Digital",
+
+  "liveDashboard": "Live Complaint Dashboard",
+
+  "roadDamage": "Road Damage",
+  "garbage": "Garbage Dump",
+  "streetLight": "Street Light",
+  "waterLeakage": "Water Leakage",
+
+  "highPriority": "High Priority",
+  "assigned": "Assigned",
+  "processing": "Processing",
+  "resolved": "Resolved",
+
+  "aiProcessing": "AI Processing",
+
+  "visionCompleted": "Vision AI ✔",
+  "speechCompleted": "Speech AI ✔",
+  "departmentCompleted": "Department Routing ✔",
+
+  "whyTitle": "Why CivicAI?",
+
+  "whySubtitle": "Today's complaint management is slow, manual and inefficient. CivicAI automates the complete complaint workflow using Artificial Intelligence.",
+
+  "currentSystem": "Current Complaint System",
+
+  "manualVerification": "Manual complaint verification",
+
+  "wrongDepartment": "Wrong department assignment",
+
+  "delayProcessing": "Delayed complaint processing",
+
+  "noUpdates": "No real-time updates",
+
+  "civicSolution": "CivicAI Solution",
+
+  "visionDetect": "Vision AI automatically identifies civic issues",
+
+  "policyDetect": "AI assigns the correct government department",
+
+  "priorityDetect": "AI determines complaint priority instantly",
+
+  "liveTracking": "Citizens receive live complaint tracking",
+  "featuresTitle":"Core Features",
+
+"featuresSubtitle":"Designed to simplify complaint management for citizens and government authorities.",
+
+"visionTitle":"Vision AI",
+
+"visionDesc":"Detect potholes, garbage, damaged roads, street lights and civic infrastructure issues automatically.",
+
+"voiceTitle":"Voice Complaint",
+
+"voiceDesc":"Citizens can simply speak. AI converts speech into structured complaints.",
+
+"routingTitle":"Smart Department Routing",
+
+"routingDesc":"Automatically routes complaints to the correct government department.",
+
+"agentsTitle":"Multi AI Agents",
+
+"agentsDesc":"Specialized AI agents collaborate to process every complaint accurately.",
+
+"trackingTitle":"Live Complaint Tracking",
+
+"trackingDesc":"Track complaint status from submission until resolution.",
+
+"analyticsTitle":"Government Analytics",
+
+"analyticsDesc":"Powerful dashboard with trends, hotspots and department performance.","workflowTitle":"How CivicAI Works",
+
+"workflowSubtitle":"Artificial Intelligence automates every step from complaint submission to resolution.",
+
+"step1":"📷 Upload Image",
+
+"step2":"🎤 Record Voice",
+
+"step3":"📍 Share Location",
+
+"step4":"🧠 AI Analysis",
+
+"step5":"🏛 Department Assignment",
+
+"step6":"📲 Live Complaint Tracking",
+"ctaTitle":"Together Let's Build a Cleaner & Smarter India",
+
+"ctaSubtitle":"Empowering citizens with Artificial Intelligence for faster complaint resolution and transparent governance.",
+
+"ctaButton":"Report Complaint Now",
+"footerText":"AI Powered Smart Governance Platform",
+
+"footerRights":"All Rights Reserved",
+"whyCivicAI": "Why CivicAI"
+}
